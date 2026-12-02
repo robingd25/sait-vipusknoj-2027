@@ -21,3 +21,5 @@
 @media (max-width: 900px) {
   .program-card.wide > img { height: auto; }
 }
+#maxMessageDetails { margin-top: 8px; }
+#maxMessage { width: 100%; font: inherit; margin-top: 8px; }

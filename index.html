@@ -191,9 +191,13 @@
         <div class="result-buttons">
           <a id="waResult" class="messenger wa" target="_blank" rel="noopener">WhatsApp</a>
           <a id="tgResult" class="messenger tg" target="_blank" rel="noopener">Telegram</a>
-          <a id="maxResult" class="messenger max" target="_blank" rel="noopener">MAX</a>
+          <a id="maxResult" href="https://max.ru/u/f9LHodD0cOLAjQOpj1O_qbjnSE6S2thGLewvEt0qrlqVMUgG7YhUUlILYqo" class="messenger max" target="_blank" rel="noopener">Открыть контакт в MAX</a>
         </div>
-        <small>В MAX выберите чат с менеджером <a href="https://max.ru/u/f9LHodD0cOLAjQOpj1O_qbjnSE6S2thGLewvEt0qrlqVMUgG7YhUUlILYqo" target="_blank" rel="noopener">«Робин Гуд»</a>.</small>
+        <small id="maxCopyStatus" role="status">При открытии MAX скопируем заявку. Вставьте её в чат с менеджером и отправьте.</small>
+        <details id="maxMessageDetails">
+          <summary>Текст заявки для ручного копирования</summary>
+          <textarea id="maxMessage" aria-label="Текст заявки" rows="6" readonly></textarea>
+        </details>
         <button class="restart" id="restartQuiz">Пройти заново</button>
       </div>
     </div>
