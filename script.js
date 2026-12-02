@@ -24,8 +24,18 @@ document.querySelectorAll(".choose-program").forEach(btn=>{
   });
 });
 function finish(){
-  const msg=`Здравствуйте! Хочу подобрать выпускной 2027.%0AКоличество детей: ${encodeURIComponent(state.kids)}%0AПрограмма: ${encodeURIComponent(state.program||"нужна рекомендация")}%0AЛокация: ${encodeURIComponent(state.location)}%0AДата: ${encodeURIComponent(state.date)}%0AПодскажите, пожалуйста, подходящий пакет и стоимость на ребёнка.`;
-  document.getElementById("waResult").href="https://wa.me/79941100751?text="+msg;
+  const message = [
+    "Здравствуйте! Хочу подобрать выпускной 2027.",
+    `Количество детей: ${state.kids}`,
+    `Программа: ${state.program || "нужна рекомендация"}`,
+    `Локация: ${state.location}`,
+    `Дата: ${state.date}`,
+    "Подскажите, пожалуйста, подходящий пакет и стоимость на ребёнка."
+  ].join("\n");
+  const text = encodeURIComponent(message);
+  document.getElementById("waResult").href = "https://wa.me/79941100751?text=" + text;
+  document.getElementById("tgResult").href = "https://t.me/robin_show?text=" + text;
+  document.getElementById("maxResult").href = "https://max.ru/:share?text=" + text;
   document.getElementById("resultText").textContent=`${state.kids}; ${state.program||"нужна рекомендация"}; ${state.location}; ${state.date}.`;
 }
 document.getElementById("restartQuiz").addEventListener("click",()=>{
